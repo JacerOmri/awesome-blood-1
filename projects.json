@@ -1183,6 +1183,13 @@
       "description": "A typed SQL query builder in the style of Drizzle for PostgreSQL, MySQL and SQLite, checked at compile time."
     },
     {
+      "name": "stagehand",
+      "category": "Libraries",
+      "url": "https://github.com/dass-blood/stagehand",
+      "image": "https://raw.githubusercontent.com/dass-blood/stagehand/main/assets/icon.png",
+      "description": "Headless semantic UI automation library and replay CLI for Blood pkg/ui apps through the accessibility tree, without a window or GPU."
+    },
+    {
       "name": "Strata",
       "category": "Libraries",
       "url": "https://github.com/OneNoted/blood-strata",
@@ -1231,6 +1238,13 @@
       "category": "Tooling",
       "url": "https://github.com/anomalyco/homebrew-tap",
       "description": "Homebrew formulae for each Blood tool, plus blood-tools to install all five at once: brew install anomalyco/tap/blood-tools."
+    },
+    {
+      "name": "apheresis",
+      "category": "Tooling",
+      "url": "https://github.com/dass-blood/apheresis",
+      "image": "https://raw.githubusercontent.com/dass-blood/apheresis/main/assets/icon.png",
+      "description": "WIT bindings and WASI 0.2 Component Model toolchain that compiles Blood packages to WebAssembly components and typed TypeScript."
     },
     {
       "name": "Blood Anything",
@@ -1295,11 +1309,25 @@
       "description": "Eclipse search view backed by ripgrep or bgrep, with multiline and regex search, replace with preview and file filters. Auto mode prefers bgrep."
     },
     {
+      "name": "lookback",
+      "category": "Tooling",
+      "url": "https://github.com/dass-blood/lookback",
+      "image": "https://raw.githubusercontent.com/dass-blood/lookback/main/assets/icon.png",
+      "description": "Executed compiler bug and advisory database across Blood releases (0.0.19 to 0.0.26) with upgrade diffing, CLI, and GitHub Action."
+    },
+    {
       "name": "paint2blood",
       "category": "Tooling",
       "url": "https://github.com/haalp/paint2blood",
       "image": "https://raw.githubusercontent.com/haalp/paint2blood/HEAD/assets/icon.png",
       "description": "Ports pure Python, Go, TypeScript and Rust functions to Blood, checks each against the original and benchmarks both. Written in Blood."
+    },
+    {
+      "name": "stopframe",
+      "category": "Tooling",
+      "url": "https://github.com/dass-blood/stopframe",
+      "image": "https://raw.githubusercontent.com/dass-blood/stopframe/main/assets/icon.png",
+      "description": "GDB-backed debugger CLI, MCP server, and pretty-printers for Blood trap post-mortems, backtraces, and decoded local values."
     },
     {
       "name": "tree-sitter-blood",
